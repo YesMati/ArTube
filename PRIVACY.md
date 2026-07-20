@@ -2,19 +2,14 @@
 
 **Última actualización:** 20 de julio de 2026
 
-## 1. Información General
-ArTube ("nosotros" o "la aplicación") respeta la privacidad de sus usuarios. Esta Política de Privacidad explica cómo recopilamos, usamos y protegemos la información al utilizar nuestra aplicación de escritorio.
+## 1. Descripción General
+ArTube es un cliente de escritorio para YouTube. Respetamos tu privacidad y nos comprometemos a proteger los datos personales a los que se accede mediante los servicios API de Google.
 
-## 2. Datos Recopilados y Uso de la API de Google
-ArTube utiliza los servicios API de YouTube para acceder a la información necesaria para el funcionamiento de la app:
-* **Autenticación:** La app utiliza OAuth 2.0 para autenticar la cuenta del usuario directamente con Google. No almacenamos tus credenciales ni contraseñas.
-* **Datos de Usuario:** Solamente se accede a los datos de la cuenta autorizados por el usuario para la gestión dentro de la app (como suscripciones y listas).
+## 2. Uso de la API de Google
+ArTube utiliza OAuth 2.0 para autenticar a los usuarios directamente con los servidores de Google. La aplicación solicita únicamente los permisos necesarios para permitir la reproducción de videos y la administración de suscripciones o listas de reproducción del usuario.
 
-## 3. Almacenamiento de Datos
-ArTube es un cliente de escritorio local. Todos los tokens de acceso y configuraciones de sesión se guardan de forma local en el dispositivo del usuario y **nunca** se transmiten a servidores externos de terceros.
+## 3. Almacenamiento y Protección de Datos
+Todos los tokens de sesión de OAuth 2.0 se almacenan de forma totalmente local en la computadora del usuario. ArTube **no recopila, transmite ni almacena ningún dato personal en servidores externos**.
 
-## 4. Compartición de Información
-No vendemos, alquilamos ni compartimos ningún dato personal o de la cuenta con ningún tercero.
-
-## 5. Contacto
-Si tienes preguntas sobre esta política, puedes contactarnos a través de GitHub o enviando un correo a: `gg4matias@gmail.com`.
+## 4. Contacto
+Para dudas sobre esta política de privacidad, puedes contactarnos en: `gg4matias@gmail.com`.
