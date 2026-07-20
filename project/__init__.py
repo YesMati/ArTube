@@ -1,0 +1,1 @@
+"""Paquete core: lógica de negocio (perfiles, reproductor, plugins)."""
