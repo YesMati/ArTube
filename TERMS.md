@@ -3,18 +3,13 @@
 **Última actualización:** 20 de julio de 2026
 
 ## 1. Aceptación de los Términos
-Al descargar o utilizar **ArTube**, aceptas cumplir con estos Términos y Condiciones del Servicio.
+Al descargar o utilizar la aplicación de escritorio **ArTube**, aceptas estos Términos y Condiciones.
 
-## 2. Uso de los Servicios API de Google y YouTube
-El uso de ArTube requiere interacción con los servicios de YouTube. Al utilizar la aplicación, también aceptas cumplir con:
-* Los [Términos de Servicio de YouTube](https://www.youtube.com/t/terms).
-* La [Política de Privacidad de Google](https://policies.google.com/privacy).
+## 2. Relación con YouTube
+El uso de ArTube requiere interacción con la API de YouTube. Al utilizar la aplicación, aceptas regirte por los [Términos de Servicio de YouTube](https://www.youtube.com/t/terms) y la [Política de Privacidad de Google](https://policies.google.com/privacy).
 
 ## 3. Uso Permitido
-ArTube está diseñado exclusivamente para uso personal y no comercial del cliente de escritorio. Queda prohibida cualquier modificación del software para infringir derechos de autor o violar las políticas de YouTube.
+ArTube está destinado exclusivamente a uso personal y no comercial. Queda prohibido modificar la aplicación para eludir restricciones o violar los Términos de Servicio de YouTube.
 
-## 4. Limitación de Responsabilidad
-La aplicación se proporciona "tal cual" sin garantías de ningún tipo. El desarrollador no se hace responsable por interrupciones en el servicio derivadas de cambios en la API de YouTube.
-
-## 5. Contacto
-Para consultas relacionadas con los términos de uso, contacta a `gg4matias@gmail.com`.
+## 4. Contacto
+Si tienes dudas sobre los términos del servicio, escribe a: `gg4matias@gmail.com`.
