@@ -1,26 +1,26 @@
 # ArTube
 
-**ArTube** es una aplicación de escritorio diseñada para la gestión y reproducción personal de contenido multimedia mediante la API de YouTube.
+**ArTube** es una aplicación de escritorio diseñada para la reproducción y gestión personal de contenido multimedia alojado en YouTube.
 
 ---
 
 ## Propósito de la Aplicación
 
-ArTube permite a los usuarios interactuar con su cuenta de YouTube de forma nativa desde el escritorio, ofreciendo las siguientes funciones:
+ArTube permite a los usuarios interactuar con la plataforma de YouTube desde una interfaz nativa de escritorio, ofreciendo las siguientes funciones:
 
-* **Autenticación Segura:** Conexión mediante OAuth 2.0 de Google.
-* **Gestión de Contenido:** Visualización y administración personal de reproducciones y listas de reproducción.
-* **Interfaz de Escritorio:** Optimización de la experiencia de usuario fuera del navegador web.
-
----
-
-## Dominio y Propiedad
-
-Este repositorio es la página principal oficial y el código fuente del proyecto **ArTube**, desarrollado y mantenido por [@YesMati](https://github.com/YesMati).
+* **Autenticación mediante Google OAuth 2.0:** Inicio de sesión seguro con la cuenta personal del usuario.
+* **Gestión de Contenido:** Visualización y organización de listas de reproducción, suscripciones y contenido favorito.
+* **Interfaz Personalizada:** Experiencia de reproducción nativa y optimizada fuera del navegador web.
 
 ---
 
-## Enlaces Legales
+## Titularidad y Desarrollo
 
-* [Política de Privacidad](./PRIVACY.md)
-* [Términos y Condiciones del Servicio](./TERMS.md)
+Este proyecto es desarrollado y administrado exclusivamente por **YesMati** ([@YesMati](https://github.com/YesMati)).
+
+---
+
+## Información Legal
+
+* [Política de Privacidad](https://yesmati.github.io/ArTube/PRIVACY.html)
+* [Términos y Condiciones del Servicio](https://yesmati.github.io/ArTube/TERMS.html)
